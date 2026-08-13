@@ -1,4 +1,12 @@
-# Psicologando
+<div align="center">
+    <img
+      src="assets/logo.png"
+      width="720"
+    />
+  <br>
+</div>
+
+## Sobre
 
 O Psicologando é uma nova experiência mobile de apoio ao bem-estar emocional. O projeto busca reunir, em um ambiente acolhedor e acessível, ferramentas para registrar sentimentos, organizar lembretes de medicamentos, encontrar conteúdos de apoio e acessar uma rede confiável de profissionais.
 
@@ -38,6 +46,20 @@ O Psicologando não substitui acompanhamento psicológico, psiquiátrico ou méd
 - [x] Contratos remotos para Materiais de Apoio e Profissionais.
 - [x] Estados de carregamento, erro e conteúdo vazio nas áreas remotas.
 - [x] Base validada com TypeScript e bundle Android.
+
+## Download para Android
+
+Uma versão instalável do Psicologando está disponível através do GitHub Releases.
+
+<div align="center">
+  <a href="https://github.com/danielifpb/Psicologando-2.0/releases/tag/Psicologando">
+    <img src="https://img.shields.io/badge/BAIXAR_APK-PSICOLOGANDO-EEC802?style=for-the-badge&logo=android&logoColor=000000&labelColor=EEC802&color=EEC802" alt="Baixar Psicologando 2.0 para Android">
+  </a>
+</div>
+
+> A instalação é realizada através de um arquivo APK. Como o aplicativo não é distribuído pela Google Play Store, o Android poderá solicitar autorização para instalar aplicativos provenientes do navegador ou gerenciador de arquivos utilizado.
+
+As versões publicadas do aplicativo podem ser consultadas na página de Releases do projeto.
 
 ## Próximas etapas
 
